@@ -1,0 +1,30 @@
+{
+    "name": "imgsrc/laravel",
+    "description": "The official Laravel client for ImgSrc — real-time image processing, uploads, and delivery for Laravel apps.",
+    "keywords": ["imgsrc", "laravel", "images", "cdn", "image-processing"],
+    "license": "MIT",
+    "type": "library",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/view": "^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ImgSrc\\Laravel\\": "src"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ImgSrc\\Laravel\\ImgSrcServiceProvider"
+            ],
+            "aliases": {
+                "ImgSrc": "ImgSrc\\Laravel\\Facades\\ImgSrc"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
